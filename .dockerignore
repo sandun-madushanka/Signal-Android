@@ -1,0 +1,51 @@
+# Git files
+.git/
+.gitignore
+.gitattributes
+.github/
+
+# Gradle build directories
+.gradle/
+build/
+app/build/
+*/build/
+**/build/
+
+# IDE directories
+.idea/
+.vscode/
+*.iml
+local.properties
+
+# Android/NDK
+*.so
+*.apk
+*.ap_
+*.aab
+
+# Keystores (security sensitive)
+*.jks
+*.keystore
+keystore.properties
+keystore.debug.properties
+
+# Local configuration files
+gradle.properties
+local.properties
+
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Documentation
+*.md
+!README.md
+
+# Test outputs
+test-results/
+**/test-results/
+
+# Other
+.tool-versions

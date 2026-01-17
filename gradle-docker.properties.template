@@ -1,0 +1,14 @@
+# Custom Build Configuration Template
+
+# App identifier suffix (e.g., .custom makes org.thoughtcrime.securesms.custom)
+appIdentifierSuffix=.custom
+
+# Custom domain suffix for server endpoints
+# Example: customserver.com transforms chat.signal.org to chat.signal.org.customserver.com
+customDomainSuffix=customserver.com
+
+# Gradle configuration
+org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=512m
+org.gradle.daemon=false
+org.gradle.parallel=true
+android.useAndroidX=true
